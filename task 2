@@ -1,0 +1,2310 @@
+<!DOCTYPE html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Category Icons Bar</title>
+<style>
+  *{box-sizing:border-box; margin:0; padding:0;}
+  ul{ list-style:none; }
+  body{
+    background:#0a0a0a;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:60px 20px;
+    font-family:'Helvetica Neue', Arial, sans-serif;
+  }
+
+  nav.categories{
+    width:100%;
+    max-width:1200px;
+    overflow-x:auto;
+  }
+
+  ul.cat-list{
+    display:flex;
+    justify-content:space-between;
+    gap:18px;
+  }
+
+  ul.cat-list li{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:14px;
+    flex:1;
+    min-width:110px;
+  }
+
+  ul.cat-list a.cat-link{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:14px;
+    text-decoration:none;
+    cursor:pointer;
+  }
+
+  ul.cat-list a.cat-link b.circle{
+    width:88px;
+    height:88px;
+    border-radius:50%;
+    border:1.5px solid #4a4a4a;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition:border-color .2s ease;
+  }
+
+  ul.cat-list a.cat-link:hover b.circle{
+    border-color:#888;
+  }
+
+  ul.cat-list a.cat-link b.circle svg{
+    width:34px;
+    height:34px;
+    stroke:#5a5a5a;
+    fill:none;
+    stroke-width:1.6;
+    transition:stroke .2s ease;
+  }
+
+  ul.cat-list a.cat-link:hover b.circle svg{
+    stroke:#aaa;
+  }
+
+  ul.cat-list a.cat-link span.label{
+    font-size:20px;
+    color:#6b6b6b;
+    font-weight:400;
+    transition:color .2s ease;
+  }
+
+  ul.cat-list a.cat-link:hover span.label{
+    color:#ccc;
+  }
+</style>
+</head>
+<body>
+
+<nav class="categories">
+  <ul class="cat-list">
+
+    <li>
+      <a class="cat-link" href="#">
+        <b class="circle">
+          <svg viewBox="0 0 24 24"><path d="M4 18c0-4.4 3.6-8 8-8s8 3.6 8 8"/><path d="M2 18h20"/><path d="M12 10V6"/><path d="M9.5 6h5"/></svg>
+        </b>
+        <span class="label">Goods</span>
+      </a>
+    </li>
+
+    <li>
+      <a class="cat-link" href="#">
+        <b class="circle">
+          <svg viewBox="0 0 24 24"><path d="M20.5 9.5a2 2 0 0 0 0-4l-11-3-4 4 3 11a2 2 0 0 0 4 0"/><path d="M5.5 4.5l14 14"/></svg>
+        </b>
+        <span class="label">Events</span>
+      </a>
+    </li>
+
+    <li>
+      <a class="cat-link" href="#">
+        <b class="circle">
+          <svg viewBox="0 0 24 24">
+            <circle cx="10" cy="14" r="1.4" fill="#5a5a5a" stroke="none"/>
+            <path d="M7 11a4.2 4.2 0 0 1 6 0"/>
+            <path d="M5 9a7 7 0 0 1 10 0"/>
+            <path d="M17 6l1 1"/><path d="M19 8.5l1 .5"/><path d="M17.5 4l.5 1.2"/>
+          </svg>
+        </b>
+        <span class="label">Party</span>
+      </a>
+    </li>
+
+    <li>
+      <a class="cat-link" href="#">
+        <b class="circle">
+          <svg viewBox="0 0 24 24"><rect x="6" y="5" width="12" height="9" rx="1"/><path d="M3 18h18"/><path d="M9 18l1-3h4l1 3"/></svg>
+        </b>
+        <span class="label">Metro</span>
+      </a>
+    </li>
+
+    <li>
+      <a class="cat-link" href="#">
+        <b class="circle">
+          <svg viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="10" rx="1.5"/><path d="M9 8V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M4 12.5h16"/></svg>
+        </b>
+        <span class="label">Jobs</span>
+      </a>
+    </li>
+
+    <li>
+      <a class="cat-link" href="#">
+        <b class="circle">
+          <svg viewBox="0 0 24 24"><path d="M4 11l8-6 8 6"/><path d="M6 10v8h12v-8"/></svg>
+        </b>
+        <span class="label">Housing</span>
+      </a>
+    </li>
+
+    <li>
+      <a class="cat-link" href="#">
+        <b class="circle">
+          <svg viewBox="0 0 24 24"><path d="M12 21s7-6.5 7-11.5A7 7 0 0 0 5 9.5C5 14.5 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.2"/></svg>
+        </b>
+        <span class="label">Places</span>
+      </a>
+    </li>
+
+  </ul>
+</nav>
+
+</body>
+</html>
+<html lang="en">
+<head><!DOCTYPE html>
+<html lan<!DOCTYPE html>
+<html lang="<!DOCTYPE html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Peratude Logo</title><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>App Mockups - 3D Phones</title>
+<style>
+  :root{
+    --ink:#1c1c1c;
+    --muted:#9a9a9a;
+    --line:#eee;
+    --pill:#3a3a3a;
+    --teal:#0e4f4a;
+    --red:#e8352b;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  ul{ list-style:none; }
+  a{ text-decoration:none; color:inherit; }
+  body{
+    background:#000;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:100px 40px;
+    font-family:'Helvetica Neue', Arial, sans-serif;
+    perspective:2200px;
+  }
+
+  main.stage{
+    position:relative;
+    width:1100px;
+    height:900px;
+    transform-style:preserve-3d;
+  }
+
+  /* ---------- shared phone frame ---------- */
+  .phone{
+    position:absolute;
+    width:340px;
+    height:700px;
+    background:#0a0a0a;
+    border-radius:46px;
+    padding:10px;
+    box-shadow:0 60px 90px -30px rgba(0,0,0,0.9);
+    transform-style:preserve-3d;
+  }
+  .phone.light{ background:#fafafa; }
+  .phone > section.screen{
+    position:relative;
+    width:100%;
+    height:100%;
+    border-radius:36px;
+    overflow:hidden;
+    background:#111;
+  }
+  .phone.light > section.screen{ background:#fff; }
+
+  .notch{
+    position:absolute;
+    top:0; left:50%;
+    transform:translateX(-50%);
+    width:130px; height:26px;
+    background:inherit;
+    border-radius:0 0 18px 18px;
+    z-index:9;
+  }
+
+  header.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 18px 6px;
+    position:relative;
+    z-index:5;
+  }
+  header.topbar .icon-btn{
+    color:#fff;
+    font-size:18px;
+  }
+  .phone.light header.topbar .icon-btn{ color:var(--ink); }
+
+  /* ---------- Phone 1 : video / music app ---------- */
+  .phone-1{
+    top:150px; left:0;
+    transform: rotateY(28deg) rotateX(4deg) rotateZ(-4deg) translateZ(-40px);
+    z-index:1;
+  }
+  .phone-1 figure.cover{
+    position:absolute; inset:0;
+    background:url('https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=500&q=60') center/cover;
+  }
+  .phone-1 figure.cover::after{
+    content:"";
+    position:absolute; inset:0;
+    background:linear-gradient(to top, rgba(0,0,0,0.9) 10%, rgba(0,0,0,0.05) 45%, rgba(0,0,0,0.6) 100%);
+  }
+  .phone-1 .dj{
+    position:relative; z-index:3;
+    display:flex; align-items:center; gap:10px;
+    padding:0 18px;
+  }
+  .phone-1 .dj img{
+    width:34px; height:34px; border-radius:50%; border:2px solid #ff5fa2; object-fit:cover;
+  }
+  .phone-1 .dj h4{ color:#fff; font-size:13px; }
+  .phone-1 .dj span{ display:block; color:#bbb; font-size:10px; }
+
+  .phone-1 .play-hint{
+    position:relative; z-index:3;
+    margin:190px auto 0;
+    width:46px; height:46px;
+    background:rgba(255,255,255,0.85);
+    border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    font-size:16px;
+    color:#222;
+  }
+
+  .phone-1 footer.meta{
+    position:absolute; bottom:0; left:0; right:0;
+    z-index:3;
+    padding:16px 18px 90px;
+    color:#fff;
+  }
+  .phone-1 footer.meta .time{ font-size:10px; color:#ddd; margin-bottom:6px; display:block;}
+  .phone-1 footer.meta h3{ font-size:15px; margin-bottom:4px;}
+  .phone-1 footer.meta .place{ font-size:11px; color:#ccc; }
+
+  .phone-1 aside.up-next{
+    position:absolute; bottom:0; left:0; right:0;
+    background:rgba(15,15,15,0.9);
+    display:flex; align-items:center; gap:10px;
+    padding:10px 14px;
+    z-index:4;
+  }
+  .phone-1 aside.up-next img{
+    width:32px; height:32px; border-radius:50%; object-fit:cover;
+  }
+  .phone-1 aside.up-next h5{ color:#fff; font-size:12px; }
+  .phone-1 aside.up-next span{ color:#999; font-size:10px; display:block; }
+
+  /* ---------- Phone 2 : subscribers list ---------- */
+  .phone-2{
+    top:35px; left:280px;
+    transform: rotateY(8deg) rotateX(2deg) rotateZ(-2deg) translateZ(0px);
+    z-index:2;
+  }
+  .phone-2 h2.title{
+    text-align:center;
+    font-size:14px;
+    font-weight:600;
+    color:var(--ink);
+    padding:6px 0 10px;
+    position:relative; z-index:5;
+  }
+  .phone-2 ul.subs{
+    padding:0 16px;
+    height:100%;
+    overflow:hidden;
+  }
+  .phone-2 li.sub-row{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:9px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .phone-2 li.sub-row img{
+    width:38px; height:38px; border-radius:50%; object-fit:cover;
+  }
+  .phone-2 li.sub-row .who{ flex:1; }
+  .phone-2 li.sub-row h4{ font-size:12.5px; color:var(--ink); }
+  .phone-2 li.sub-row span.stat{ font-size:10px; color:var(--muted); }
+  .phone-2 li.sub-row a.action{
+    background:var(--pill);
+    color:#fff;
+    font-size:10px;
+    padding:6px 12px;
+    border-radius:16px;
+    white-space:nowrap;
+  }
+
+  /* ---------- Phone 3 : Nike profile ---------- */
+  .phone-3{
+    top:0; left:600px;
+    transform: rotateY(-14deg) rotateX(2deg) rotateZ(2deg) translateZ(60px);
+    z-index:3;
+  }
+  .phone-3 header.topbar .dots{ font-size:20px; letter-spacing:2px;}
+
+  .phone-3 figure.hero{
+    height:180px;
+    background:linear-gradient(rgba(0,0,0,0.15),rgba(0,0,0,0.55)),
+               url('https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=500&q=60') center/cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    padding:14px 18px;
+  }
+  .phone-3 figure.hero h3{ color:#fff; font-size:16px; }
+  .phone-3 figure.hero span{ color:#eee; font-size:11px; }
+
+  .phone-3 section.brand-row{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    padding:14px 18px;
+  }
+  .phone-3 section.brand-row .logo{
+    width:56px; height:56px;
+    border-radius:50%;
+    background:var(--red);
+    display:flex; align-items:center; justify-content:center;
+    color:#fff; font-weight:800; font-size:11px; letter-spacing:0.5px;
+    flex-shrink:0;
+  }
+  .phone-3 section.brand-row ul.stats{
+    display:flex;
+    flex:1;
+    justify-content:space-between;
+    text-align:center;
+  }
+  .phone-3 section.brand-row ul.stats li h4{ font-size:16px; color:var(--ink); }
+  .phone-3 section.brand-row ul.stats li span{ font-size:10px; color:var(--muted); }
+
+  .phone-3 section.promo{
+    background:var(--teal);
+    padding:16px 18px 0;
+  }
+  .phone-3 section.promo h2{
+    color:#fff; font-size:22px; font-weight:800; letter-spacing:0.5px; margin-bottom:10px;
+  }
+  .phone-3 section.promo figure{
+    background:#fff;
+    border-radius:10px 10px 0 0;
+    height:90px;
+    display:flex; align-items:center; justify-content:center;
+    background-image:url('https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=400&q=60');
+    background-size:cover;
+    background-position:center;
+  }
+
+  .phone-3 article.post-head{
+    display:flex; align-items:center; gap:10px;
+    padding:12px 18px;
+  }
+  .phone-3 article.post-head .mini-logo{
+    width:30px; height:30px; border-radius:50%;
+    background:#000; color:#fff;
+    display:flex; align-items:center; justify-content:center;
+    font-size:9px; font-weight:700;
+  }
+  .phone-3 article.post-head h5{ font-size:12.5px; color:var(--ink); }
+  .phone-3 article.post-head span{ font-size:10px; color:var(--muted); display:block; }
+
+  .phone-3 figure.post-photo{
+    height:190px;
+    background:url('https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=500&q=60') center/cover;
+  }
+
+  .phone-3 footer.engage{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 18px;
+  }
+  .phone-3 footer.engage ul.actions{
+    display:flex; gap:16px; font-size:12px; color:var(--ink);
+  }
+  .phone-3 footer.engage ul.avatars{
+    display:flex;
+  }
+  .phone-3 footer.engage ul.avatars li img{
+    width:22px; height:22px; border-radius:50%; border:2px solid #fff; object-fit:cover; margin-left:-8px;
+  }
+  .phone-3 footer.engage ul.avatars li:first-child img{ margin-left:0; }
+  .phone-3 footer.engage span.likes{ font-size:11px; color:var(--muted); margin-left:6px;}
+</style>
+</head>
+<body>
+
+<main class="stage">
+
+  <!-- Phone 1: music / video app -->
+  <article class="phone phone-1">
+    <b class="notch"></b>
+    <section class="screen">
+      <figure class="cover"></figure>
+      <header class="topbar">
+        <a class="icon-btn">‹</a>
+        <a class="icon-btn">🔊 ⋮</a>
+      </header>
+      <span class="dj">
+        <img src="https://images.unsplash.com/photo-1633332755192-727a05c4013d?auto=format&fit=crop&w=100&q=60" alt="DJ Monster">
+        <span class="who">
+          <h4>DJ Monster</h4>
+          <span>13 min ago · 359 view</span>
+        </span>
+      </span>
+      <b class="play-hint">►</b>
+      <footer class="meta">
+        <span class="time">07:21</span>
+        <h3>Dj Monster feat Dj Bibilo - Chinese prod</h3>
+        <span class="place">Shanghai, Rouge Bar</span>
+      </footer>
+      <aside class="up-next">
+        <img src="https://images.unsplash.com/photo-1633332755192-727a05c4013d?auto=format&fit=crop&w=100&q=60" alt="">
+        <span>
+          <h5>DJ Monster</h5>
+          <span>14 min ago</span>
+        </span>
+      </aside>
+    </section>
+  </article>
+
+  <!-- Phone 2: subscribers list -->
+  <article class="phone light phone-2">
+    <b class="notch"></b>
+    <section class="screen">
+      <header class="topbar">
+        <a class="icon-btn">‹</a>
+        <a class="icon-btn">🔍</a>
+      </header>
+      <h2 class="title">Subscribers</h2>
+      <ul class="subs">
+        <li class="sub-row">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&q=60" alt="">
+          <span class="who"><h4>Jonathan Brown</h4><span class="stat">14 post · 432 followers</span></span>
+          <a class="action">Message</a>
+        </li>
+        <li class="sub-row">
+          <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?auto=format&fit=crop&w=80&q=60" alt="">
+          <span class="who"><h4>Kevin Dixon</h4><span class="stat">14 post · 432 followers</span></span>
+          <a class="action">Message</a>
+        </li>
+        <li class="sub-row">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=80&q=60" alt="">
+          <span class="who"><h4>Diana Fernandez</h4><span class="stat">14 post · 432 followers</span></span>
+          <a class="action">Follow</a>
+        </li>
+        <li class="sub-row">
+          <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=80&q=60" alt="">
+          <span class="who"><h4>Joyce Bell</h4><span class="stat">14 post · 432 followers</span></span>
+          <a class="action">Follow</a>
+        </li>
+        <li class="sub-row">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=80&q=60" alt="">
+          <span class="who"><h4>Amy Armstrong</h4><span class="stat">14 post · 432 followers</span></span>
+          <a class="action">Follow</a>
+        </li>
+        <li class="sub-row">
+          <img src="https://images.unsplash.com/photo-1499996860823-5214fcc65f8f?auto=format&fit=crop&w=80&q=60" alt="">
+          <span class="who"><h4>Alexander James</h4><span class="stat">14 post · 432 followers</span></span>
+          <a class="action">Follow</a>
+        </li>
+        <li class="sub-row">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=80&q=60" alt="">
+          <span class="who"><h4>Zachary Spencer</h4><span class="stat">14 post · 432 followers</span></span>
+          <a class="action">Follow</a>
+        </li>
+      </ul>
+    </section>
+  </article>
+
+  <!-- Phone 3: Nike profile -->
+  <article class="phone light phone-3">
+    <b class="notch"></b>
+    <section class="screen">
+      <figure class="hero">
+        <h3>Nike</h3>
+        <span>Just do it</span>
+      </figure>
+      <header class="topbar">
+        <a class="icon-btn">‹</a>
+        <a class="icon-btn dots">⋮</a>
+      </header>
+
+      <section class="brand-row">
+        <b class="logo">NIKE</b>
+        <ul class="stats">
+          <li><h4>73</h4><span>Posts</span></li>
+          <li><h4>6</h4><span>Catalogs</span></li>
+          <li><h4>45K</h4><span>Followers</span></li>
+        </ul>
+      </section>
+
+      <section class="promo">
+        <h2>PEG 35 BY YOU</h2>
+        <figure></figure>
+      </section>
+
+      <article class="post-head">
+        <b class="mini-logo">N</b>
+        <span class="who">
+          <h5>Nike</h5>
+          <span>13 min ago</span>
+        </span>
+      </article>
+
+      <figure class="post-photo"></figure>
+
+      <footer class="engage">
+        <ul class="actions">
+          <li>↗ 29</li>
+          <li>💬 29</li>
+        </ul>
+        <ul class="avatars">
+          <li><img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?auto=format&fit=crop&w=60&q=60" alt=""></li>
+          <li><img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=60&q=60" alt=""></li>
+        </ul>
+        <span class="likes">311 +4</span>
+      </footer>
+    </section>
+  </article>
+
+</main>
+
+</body>
+</html>
+<style>
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:#000;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:'Helvetica Neue', Arial, sans-serif;
+  }
+
+  figure.brand{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:14px;
+  }
+
+  figure.brand b.mark{
+    display:block;
+    width:110px;
+    height:110px;
+  }
+
+  figure.brand b.mark svg{
+    width:100%;
+    height:100%;
+  }
+
+  figure.brand figcaption{
+    font-size:20px;
+    letter-spacing:6px;
+    color:#e8e8e8;
+    font-weight:500;
+  }
+</style>
+</head>
+<body>
+
+  <figure class="brand">
+    <b class="mark">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <path d="M60 20 h60 a40 40 0 0 1 40 40 v40 a40 40 0 0 1 -40 40 h-20 l-20 40 v-40 h-20 a40 40 0 0 1 -40 -40 v-40 a40 40 0 0 1 40 -40 z"
+              fill="#1ba3d6"/>
+        <path d="M60 20 h60 a40 40 0 0 1 40 40 v10 c-30 25 -70 25 -100 -10 a40 40 0 0 1 0 -40z"
+              fill="#0e7fb0"/>
+        <path d="M78 70 q20 30 55 20 q-25 22 -55 4 q-8 -12 0 -24z" fill="#fff"/>
+      </svg>
+    </b>
+    <figcaption>PERATUDE</figcaption>
+  </figure>
+
+</body>
+</html>
+<html lang<!DOCTYPE html>
+<html lang="en"><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catchub Logo Recreation</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Pacifico&family=Signika+Negative:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #000000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+
+        /* Logo Container */
+        .logo-container {
+            position: relative;
+            display: inline-block;
+            user-select: none;
+        }
+
+        /* Base Text styling with the Red-Orange Gradient */
+        .logo-text {
+            font-family: 'Pacifico', cursive; /* A smooth, connected script font */
+            font-size: 120px;
+            font-weight: 700;
+            font-style: italic;
+            letter-spacing: -2px;
+            
+            /* Gradient Fill */
+            background: linear-gradient(to bottom, #ff5e36 0%, #ff4511 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            
+            /* Subtle dark orange drop shadow for depth */
+            filter: drop-shadow(2px 3px 0px rgba(139, 23, 0, 0.8));
+            position: relative;
+        }
+
+        /* The Glossy Reflection Line Overlay */
+        .logo-container::after {
+            content: '';
+            position: absolute;
+            top: 52%; /* Positions the gloss right across the middle */
+            left: -5%;
+            width: 110%;
+            height: 48%; /* Covers the bottom half */
+            background: rgba(0, 0, 0, 0.35); /* Darkens the bottom half slightly to create the horizon line */
+            
+            /* Curves the reflection slightly like a lens */
+            border-radius: 50% / 15% 15% 0 0; 
+            
+            /* Ensures it only cuts into the text area */
+            pointer-events: none;
+            mix-blend-mode: multiply;
+        }
+        
+        /* A secondary brilliant highlights line right at the clip seam */
+        .logo-container::before {
+            content: 'Catchub';
+            font-family: 'Pacifico', cursive;
+            font-size: 120px;
+            font-weight: 700;
+            font-style: italic;
+            letter-spacing: -2px;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            
+            /* Creates the bright reflection arc across the text top-half */
+            background: linear-gradient(to bottom, rgba(255,255,255,0.4) 0%, rgba(255,255,255,0.4) 53%, transparent 54%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            z-index: 2;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="logo-container">
+        <div class="logo-text">Catchub</div>
+    </div>
+
+</body>
+</html>
+<head>
+<meta charset="UTF-8">
+<title>App Screens - Discover / Profile / Channels</title>
+<style>
+  :root{
+    --ink:#1c1c1c;
+    --muted:#9a9a9a;
+    --line:#eee;
+    --red:#ff4d5e;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  ul{ list-style:none; }
+  a{ text-decoration:none; color:inherit; }
+  body{
+    background:#000;
+    min-height:100vh;
+    display:flex;
+    align-items:flex-end;
+    justify-content:center;
+    padding:60px 30px;
+    font-family:'Helvetica Neue', Arial, sans-serif;
+  }
+
+  main.stage{
+    position:relative;
+    display:flex;
+    align-items:flex-end;
+    gap:-20px;
+  }
+
+  .phone{
+    position:relative;
+    width:250px;
+    height:530px;
+    background:#000;
+    border-radius:34px;
+    padding:8px;
+    box-shadow:0 30px 50px -15px rgba(0,0,0,0.8);
+  }
+  .phone.raised{ width:270px; height:570px; z-index:3; margin:0 -14px; }
+  .phone:not(.raised){ z-index:1; }
+
+  .phone > section.screen{
+    position:relative;
+    width:100%;
+    height:100%;
+    background:#fff;
+    border-radius:26px;
+    overflow:hidden;
+  }
+  .phone.dark > section.screen{ background:#0d0d0d; }
+
+  header.status{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 16px 4px;
+    font-size:10px;
+    font-weight:600;
+    color:var(--ink);
+  }
+  .phone.dark header.status{ color:#fff; }
+
+  header.appbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:6px 14px 10px;
+    font-size:13px;
+    color:var(--ink);
+  }
+  header.appbar h2{ font-size:13px; font-weight:600; }
+  header.appbar a.icon{ font-size:14px; color:var(--ink); }
+  header.appbar ul.icon-group{ display:flex; gap:12px; }
+
+  /* ---------- PHONE 1: Discover ---------- */
+  .p1 figure.banner{
+    margin:0 14px 10px;
+    height:100px;
+    border-radius:8px;
+    background:linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.55)),
+               url('https://images.unsplash.com/photo-1548919973-5cef591cdbc9?auto=format&fit=crop&w=400&q=60') center/cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:0 12px;
+  }
+  .p1 figure.banner h3{ color:#f4e400; font-size:20px; font-weight:800; line-height:1.1; }
+  .p1 figure.banner span{ color:#ddd; font-size:8px; margin-top:4px; }
+
+  .p1 nav.tabs ul{ display:flex; gap:14px; padding:0 14px 10px; font-size:10px; color:var(--muted); border-bottom:1px solid var(--line); }
+  .p1 nav.tabs li.active{ color:var(--ink); font-weight:700; }
+
+  .p1 section.row{ padding:10px 14px 4px; }
+  .p1 section.row header{ display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; }
+  .p1 section.row h4{ font-size:11px; color:var(--ink); }
+  .p1 section.row span.view{ font-size:9px; color:var(--muted); }
+  .p1 ul.chip-row{ display:flex; gap:10px; }
+  .p1 ul.chip-row li{ display:flex; flex-direction:column; align-items:center; gap:4px; width:52px; }
+  .p1 ul.chip-row b.avatar{ width:44px; height:44px; border-radius:50%; background-size:cover; background-position:center; display:block; }
+  .p1 ul.chip-row h5{ font-size:8px; color:var(--ink); text-align:center; }
+  .p1 ul.chip-row span.cat{ font-size:7px; color:var(--muted); }
+
+  /* ---------- PHONE 2: Profile ---------- */
+  .p2 figure.cover{
+    height:150px;
+    background:linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.55)),
+               url('https://images.unsplash.com/photo-1471623320832-752e8bbf8413?auto=format&fit=crop&w=400&q=60') center/cover;
+    position:relative;
+  }
+  .p2 figure.cover header.status{ position:relative; z-index:2; }
+
+  .p2 figure.avatar-wrap{
+    width:78px; height:78px;
+    border-radius:50%;
+    border:3px solid #fff;
+    margin:-45px auto 0;
+    position:relative; z-index:3;
+    background:url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=60') center/cover;
+  }
+
+  .p2 h3.name{ text-align:center; font-size:14px; color:var(--ink); margin-top:8px; }
+
+  .p2 ul.stats{ display:flex; justify-content:center; gap:60px; padding:12px 0; }
+  .p2 ul.stats li{ text-align:center; }
+  .p2 ul.stats li h4{ font-size:16px; color:var(--ink); }
+  .p2 ul.stats li span{ font-size:9px; color:var(--muted); }
+
+  .p2 ul.gallery{ display:flex; gap:4px; padding:0 12px 10px; }
+  .p2 ul.gallery li{ flex:1; height:64px; border-radius:6px; background-size:cover; background-position:center; }
+
+  .p2 article.post{ padding:10px 14px 0; }
+  .p2 article.post header.pauthor{ display:flex; align-items:center; gap:8px; }
+  .p2 article.post header.pauthor img{ width:30px; height:30px; border-radius:50%; object-fit:cover; }
+  .p2 article.post header.pauthor h5{ font-size:11px; color:var(--ink); }
+  .p2 article.post header.pauthor span{ font-size:8px; color:var(--muted); display:block; }
+  .p2 article.post p.caption{ font-size:9.5px; color:#555; margin:8px 0; line-height:1.4; }
+  .p2 article.post figure.pphoto{
+    height:120px; border-radius:6px;
+    background:url('https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=60') center/cover;
+    margin-bottom:8px;
+  }
+  .p2 article.post footer.app-name{ display:flex; align-items:center; gap:6px; font-size:9px; color:var(--muted); margin-bottom:6px;}
+  .p2 article.post footer.app-name b{ width:14px; height:14px; border:1px solid var(--muted); display:inline-block; }
+
+  .p2 footer.engage{ display:flex; align-items:center; gap:10px; padding:0 14px 8px; font-size:10px; color:var(--muted); }
+  .p2 footer.engage ul.avatars{ display:flex; }
+  .p2 footer.engage ul.avatars li img{ width:16px; height:16px; border-radius:50%; border:1.5px solid #fff; margin-left:-6px; object-fit:cover; }
+  .p2 footer.engage ul.avatars li:first-child img{ margin-left:0; }
+
+  .p2 nav.bottom{ position:absolute; bottom:0; left:0; right:0; display:flex; justify-content:space-around; align-items:center; padding:10px 0; border-top:1px solid var(--line); background:#fff; }
+  .p2 nav.bottom a.icon{ font-size:15px; color:var(--ink); }
+  .p2 nav.bottom a.icon.fab{ background:var(--red); color:#fff; width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center; }
+
+  /* ---------- PHONE 3: Channels list ---------- */
+  .p3 ul.channels{ padding:0 12px; display:grid; grid-template-columns:1fr 1fr; gap:2px 10px; }
+  .p3 li.channel{ display:flex; align-items:center; gap:8px; padding:10px 0; position:relative; }
+  .p3 li.channel b.logo{
+    width:38px; height:38px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    font-size:9px; font-weight:800; color:#fff; flex-shrink:0;
+    background-size:cover; background-position:center;
+  }
+  .p3 li.channel span.info{ flex:1; min-width:0; }
+  .p3 li.channel h5{ font-size:10.5px; color:var(--ink); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .p3 li.channel span.cat{ font-size:8px; color:var(--muted); display:block; }
+  .p3 li.channel span.followers{ font-size:8px; color:var(--muted); display:block; }
+  .p3 li.channel b.dot{ position:absolute; top:6px; right:4px; width:6px; height:6px; border-radius:50%; background:var(--red); }
+
+  .p3 nav.bottom{ position:absolute; bottom:0; left:0; right:0; display:flex; justify-content:space-around; align-items:center; padding:10px 0; border-top:1px solid var(--line); background:#fff; }
+  .p3 nav.bottom a.icon{ font-size:15px; color:var(--ink); }
+  .p3 nav.bottom a.icon.fab{ background:var(--red); color:#fff; width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center; }
+</style>
+</head>
+<body>
+
+<main class="stage">
+
+  <!-- PHONE 1: Discover -->
+  <article class="phone p1">
+    <section class="screen">
+      <header class="status"><span>●●●●●  📶</span><span>9:41</span><span>🔋</span></header>
+      <header class="appbar">
+        <a class="icon">‹</a><h2>Discover</h2><a class="icon">🔍</a>
+      </header>
+
+      <figure class="banner">
+        <h3>SHANGHAI NEWS</h3>
+        <span>every day breaking news</span>
+      </figure>
+
+      <nav class="tabs">
+        <ul>
+          <li class="active">Sport</li><li>Art</li><li>News</li><li>Bussines</li><li>Life Style</li>
+        </ul>
+      </nav>
+
+      <section class="row">
+        <header><h4>New Channels</h4><span class="view">View</span></header>
+        <ul class="chip-row">
+          <li><b class="avatar" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=100&q=60')"></b><h5>Noodle Bowl</h5><span class="cat">Restaurant</span></li>
+          <li><b class="avatar" style="background-image:url('https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=100&q=60')"></b><h5>Medic Coco</h5><span class="cat">Health</span></li>
+          <li><b class="avatar" style="background-image:url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=100&q=60')"></b><h5>Bright skincare</h5><span class="cat">Product</span></li>
+          <li><b class="avatar" style="background-image:url('https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=100&q=60')"></b><h5>Humor TV</h5><span class="cat">Comedy</span></li>
+        </ul>
+      </section>
+
+      <section class="row">
+        <header><h4>Recommended for you</h4><span class="view">View</span></header>
+        <ul class="chip-row">
+          <li><b class="avatar" style="background-image:url('https://images.unsplash.com/photo-1481277542470-605612bd2d61?auto=format&fit=crop&w=100&q=60')"></b><h5>Parnassus</h5><span class="cat">Education</span></li>
+          <li><b class="avatar" style="background-image:url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=100&q=60')"></b><h5>Air Asia</h5><span class="cat">Service</span></li>
+          <li><b class="avatar" style="background-image:url('https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=100&q=60')"></b><h5>Chess club</h5><span class="cat">Sport</span></li>
+          <li><b class="avatar" style="background-image:url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=100&q=60')"></b><h5>Iron Lodge</h5><span class="cat">Sport</span></li>
+        </ul>
+      </section>
+
+      <section class="row">
+        <header><h4>Nearest Channels</h4><span class="view">View</span></header>
+        <ul class="chip-row">
+          <li><b class="avatar" style="background-image:url('https://images.unsplash.com/photo-1502764613149-7f1d229e230f?auto=format&fit=crop&w=100&q=60')"></b><h5>Funny Cube</h5><span class="cat">Comedy</span></li>
+          <li><b class="avatar" style="background-image:url('https://images.unsplash.com/photo-1583912267550-d44c9c6d3b56?auto=format&fit=crop&w=100&q=60')"></b><h5>Weapons of the World</h5><span class="cat">Technology</span></li>
+          <li><b class="avatar" style="background-image:url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=100&q=60')"></b><h5>Famous Writers</h5><span class="cat">Education</span></li>
+          <li><b class="avatar" style="background-image:url('https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=100&q=60')"></b><h5>Shanghai live</h5><span class="cat">Life style</span></li>
+        </ul>
+      </section>
+    </section>
+  </article>
+
+  <!-- PHONE 2: Profile -->
+  <article class="phone dark raised p2">
+    <section class="screen">
+      <figure class="cover">
+        <header class="status"><span>●●●●●  📶</span><span>9:41</span><span>🔋</span></header>
+      </figure>
+      <figure class="avatar-wrap"></figure>
+      <h3 class="name">Jennyfer Beckinsale</h3>
+      <p style="text-align:center; font-size:9px; color:var(--muted)">29, Shanghai Graphic Designer</p>
+
+      <ul class="stats">
+        <li><h4>475</h4><span>Following</span></li>
+        <li><h4>142</h4><span>Followers</span></li>
+      </ul>
+
+      <ul class="gallery">
+        <li style="background-image:url('https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=200&q=60')"></li>
+        <li style="background-image:url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=200&q=60')"></li>
+        <li style="background-image:url('https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=200&q=60')"></li>
+      </ul>
+
+      <article class="post">
+        <header class="pauthor">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=60" alt="">
+          <span><h5>Jennyfer Beckinsale</h5><span>13 min ago</span></span>
+        </header>
+        <p class="caption">Curabitur lobortis id lorem id bibendum. Ut id lorem magna. Quisque volutpat augue enim, pulvinar nibh.</p>
+        <figure class="pphoto"></figure>
+        <footer class="app-name"><b></b> Revolution Apps &nbsp;|&nbsp; Peratude.com/revolution</footer>
+      </article>
+
+      <footer class="engage">
+        <span>♥ 311</span>
+        <ul class="avatars">
+          <li><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=40&q=60" alt=""></li>
+          <li><img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=40&q=60" alt=""></li>
+          <li><img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=40&q=60" alt=""></li>
+        </ul>
+        <span>+4</span>
+        <span>↗ 29</span>
+        <span>💬 29</span>
+      </footer>
+
+      <nav class="bottom">
+        <a class="icon">🔖</a>
+        <a class="icon">💬</a>
+        <a class="icon fab">+</a>
+        <a class="icon">⚡</a>
+        <a class="icon">👤</a>
+      </nav>
+    </section>
+  </article>
+
+  <!-- PHONE 3: Channels list -->
+  <article class="phone p3">
+    <section class="screen">
+      <header class="status"><span>●●●●●  📶</span><span>9:41</span><span>🔋</span></header>
+      <header class="appbar">
+        <h2>Channels</h2>
+        <ul class="icon-group"><a class="icon">＋</a><a class="icon">🔍</a></ul>
+      </header>
+
+      <ul class="channels">
+        <li class="channel">
+          <b class="logo" style="background:#e0533f"></b>
+          <span class="info"><h5>Century Avenu</h5><span class="cat">Lifestyle</span><span class="followers">689 followers</span></span>
+        </li>
+        <li class="channel">
+          <b class="dot"></b>
+          <b class="logo" style="background:url('https://images.unsplash.com/photo-1548919973-5cef591cdbc9?auto=format&fit=crop&w=100&q=60') center/cover"></b>
+          <span class="info"><h5>Shanghai live</h5><span class="cat">Lifestyle</span><span class="followers">465K followers</span></span>
+        </li>
+        <li class="channel">
+          <b class="logo" style="background:#0b5c36; color:#fff; display:flex; align-items:center; justify-content:center; font-size:8px;">Coffee</b>
+          <span class="info"><h5>Starbucks</h5><span class="cat">Coffee</span><span class="followers">38K followers</span></span>
+        </li>
+        <li class="channel">
+          <b class="dot"></b>
+          <b class="logo" style="background:#161616; color:#fff; display:flex; align-items:center; justify-content:center; font-size:7px;">GAMES</b>
+          <span class="info"><h5>Epic games</h5><span class="cat">Games</span><span class="followers">234K followers</span></span>
+        </li>
+        <li class="channel">
+          <b class="logo" style="background:#c22; color:#fff; display:flex; align-items:center; justify-content:center; font-size:8px;">DJ</b>
+          <span class="info"><h5>Dj Monkx</h5><span class="cat">Music</span><span class="followers">6M followers</span></span>
+        </li>
+        <li class="channel">
+          <b class="dot"></b>
+          <b class="logo" style="background:#111; color:#fff; display:flex; align-items:center; justify-content:center; font-size:8px;">NIKE</b>
+          <span class="info"><h5>Nike</h5><span class="cat">Shop</span><span class="followers">1M followers</span></span>
+        </li>
+        <li class="channel">
+          <b class="logo" style="background:url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=100&q=60') center/cover"></b>
+          <span class="info"><h5>Movie Night</h5><span class="cat">Movie</span><span class="followers">3M followers</span></span>
+        </li>
+        <li class="channel">
+          <b class="dot"></b>
+          <b class="logo" style="background:#1b3a63; color:#fff; display:flex; align-items:center; justify-content:center; font-size:8px;">★</b>
+          <span class="info"><h5>Marvel Show</h5><span class="cat">News</span><span class="followers">231K followers</span></span>
+        </li>
+        <li class="channel">
+          <b class="logo" style="background:url('https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=100&q=60') center/cover"></b>
+          <span class="info"><h5>Shanghai apartments</h5><span class="cat">Business</span><span class="followers">38K followers</span></span>
+        </li>
+        <li class="channel">
+          <b class="dot"></b>
+          <b class="logo" style="background:#f4c542; color:#fff; display:flex; align-items:center; justify-content:center; font-size:8px;">🏠</b>
+          <span class="info"><h5>Cute shelter</h5><span class="cat">Animal</span><span class="followers">98K followers</span></span>
+        </li>
+      </ul>
+
+      <nav class="bottom">
+        <a class="icon">🔖</a>
+        <a class="icon">💬</a>
+        <a class="icon fab">◎</a>
+        <a class="icon">⚡</a>
+        <a class="icon">👤</a>
+      </nav>
+    </section>
+  </article>
+
+</main>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile UI Dashboard Showcase</title>
+    <style>
+        :root {
+            --bg-color: #0b0c10;
+            --phone-bg: #ffffff;
+            --text-main: #1f2833;
+            --text-muted: #7a7a7a;
+            --accent-red: #ff4d5a;
+            --accent-blue: #2b7a78;
+            --border-color: #f0f0f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        /* Container for the 3 phones */
+        .showcase-container {
+            display: flex;
+            gap: 30px;
+            max-width: 1200px;
+            width: 100%;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* Phone Frame Mockup */
+        .phone-mockup {
+            background: var(--phone-bg);
+            width: 360px;
+            height: 740px;
+            border-radius: 40px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            border: 12px solid #1a1a1a;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Status Bar Simulation */
+        .status-bar {
+            height: 30px;
+            padding: 5px 25px 0 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12px;
+            font-weight: 600;
+            color: #333;
+            z-index: 10;
+        }
+        .phone-mockup.dark-mode .status-bar {
+            color: #fff;
+        }
+
+        /* Bottom Navigation Bar */
+        .nav-bar {
+            height: 60px;
+            border-top: 1px solid var(--border-color);
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background: #fff;
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+        }
+        .nav-item {
+            font-size: 20px;
+            color: #bbb;
+            cursor: pointer;
+            position: relative;
+        }
+        .nav-item.active {
+            color: var(--accent-red);
+        }
+        .center-add-btn {
+            background: var(--accent-red);
+            color: white !important;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 24px;
+            box-shadow: 0 4px 10px rgba(255, 77, 90, 0.4);
+            transform: translateY(-5px);
+        }
+
+        /* Content Area */
+        .content {
+            padding: 15px 20px;
+            flex: 1;
+            overflow-y: auto;
+            margin-bottom: 60px;
+        }
+        .content::-webkit-scrollbar {
+            display: none; /* Hide scrollbar for clean UI */
+        }
+
+        /* Header Layout */
+        .screen-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .screen-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-main);
+            text-align: center;
+            flex: 1;
+        }
+
+        /* --- SCREEN 1: DISCOVER --- */
+        .hero-banner {
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1513694203232-719a280e022f?w=400') center/cover;
+            height: 140px;
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: white;
+            margin-bottom: 20px;
+        }
+        .hero-banner h2 { font-size: 24px; letter-spacing: 1px; }
+        
+        .categories {
+            display: flex;
+            gap: 15px;
+            overflow-x: auto;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-muted);
+        }
+        .categories span.active {
+            color: var(--text-main);
+            border-bottom: 2px solid var(--accent-red);
+            padding-bottom: 2px;
+        }
+
+        .section-title {
+            display: flex;
+            justify-content: space-between;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        .section-title a { color: #bbb; text-decoration: none; font-size: 12px; }
+
+        .circle-row {
+            display: flex;
+            gap: 15px;
+            overflow-x: auto;
+            padding-bottom: 15px;
+            margin-bottom: 15px;
+        }
+        .circle-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            min-width: 65px;
+        }
+        .circle-thumb {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: #eee;
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        /* --- SCREEN 2: PROFILE (DARK MODE) --- */
+        .phone-mockup.dark-mode {
+            background: #121212;
+            color: #fff;
+        }
+        .profile-header {
+            background: url('https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=400') center/cover;
+            height: 220px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            align-items: center;
+            padding-bottom: 45px;
+        }
+        .profile-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 3px solid white;
+            background: url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150') center/cover;
+            position: absolute;
+            bottom: -40px;
+        }
+        .profile-info {
+            text-align: center;
+            margin-top: 50px;
+            margin-bottom: 20px;
+        }
+        .profile-info h3 { font-size: 16px; margin-bottom: 2px;}
+        .profile-info p { font-size: 11px; color: #aaa; }
+
+        .stats-row {
+            display: flex;
+            justify-content: space-around;
+            padding: 0 40px;
+            margin-bottom: 20px;
+        }
+        .stat-box { text-align: center; }
+        .stat-box .count { font-size: 18px; font-weight: 700; color: #fff;}
+        .stat-box .label { font-size: 11px; color: #888; }
+
+        .grid-gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 5px;
+            margin-bottom: 15px;
+        }
+        .grid-gallery div {
+            height: 80px;
+            background: #333;
+            border-radius: 4px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* --- SCREEN 3: CHANNELS --- */
+        .channels-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        .channel-card {
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+        .badge-dot {
+            width: 6px;
+            height: 6px;
+            background: var(--accent-red);
+            border-radius: 50%;
+            position: absolute;
+            top: 12px;
+            right: 12px;
+        }
+        .channel-logo {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+        }
+        .channel-name { font-size: 13px; font-weight: 700; color: var(--text-main); }
+        .channel-cat { font-size: 10px; color: var(--text-muted); margin-bottom: 10px; }
+        .channel-followers { font-size: 11px; font-weight: 600; color: #444; }
+
+    </style>
+</head>
+<body>
+
+<div class="showcase-container">
+
+    <div class="phone-mockup">
+        <div class="status-bar">
+            <span>9:41</span>
+            <span>📶 🔋</span>
+        </div>
+        <div class="content">
+            <div class="screen-header">
+                <span>🔍</span>
+                <div class="screen-title">Discover</div>
+                <span>🔔</span>
+            </div>
+
+            <div class="hero-banner">
+                <h2>SHANGHAI<br>NEWS</h2>
+                <p style="font-size: 10px; opacity: 0.8; margin-top: 5px;">Every day breaking news</p>
+            </div>
+
+            <div class="categories">
+                <span class="active">All</span>
+                <span>Sport</span>
+                <span>Art</span>
+                <span>News</span>
+                <span>Business</span>
+            </div>
+
+            <div class="section-title">
+                <span>New Channels</span>
+                <a href="#">View all</a>
+            </div>
+            <div class="circle-row">
+                <div class="circle-item"><div class="circle-thumb" style="background:#ff6b6b;">🍜</div><span style="font-size:10px;">Noodle Bowl</span></div>
+                <div class="circle-item"><div class="circle-thumb" style="background:#4dadf7;">🏥</div><span style="font-size:10px;">Medic Coco</span></div>
+                <div class="circle-item"><div class="circle-thumb" style="background:#ffd43b;">☀️</div><span style="font-size:10px;">Bright Skin</span></div>
+                <div class="circle-item"><div class="circle-thumb" style="background:#5c7cfa;">🍔</div><span style="font-size:10px;">Burger House</span></div>
+            </div>
+
+            <div class="section-title">
+                <span>Recommended for you</span>
+                <a href="#">View all</a>
+            </div>
+            <div class="circle-row">
+                <div class="circle-item"><div class="circle-thumb" style="background:#343a40;">🏛️</div><span style="font-size:10px;">Parnassus</span></div>
+                <div class="circle-item"><div class="circle-thumb" style="background:#e64980;">✈️</div><span style="font-size:10px;">Air Asia</span></div>
+                <div class="circle-item"><div class="circle-thumb" style="background:#12b886;">♟️</div><span style="font-size:10px;">Chess Club</span></div>
+                <div class="circle-item"><div class="circle-thumb" style="background:#7950f2;">🎵</div><span style="font-size:10px;">The Strokes</span></div>
+            </div>
+        </div>
+        <div class="nav-bar">
+            <span class="nav-item active">🏠</span>
+            <span class="nav-item">💬</span>
+            <span class="nav-item center-add-btn">+</span>
+            <span class="nav-item">⚡</span>
+            <span class="nav-item">👤</span>
+        </div>
+    </div>
+
+
+    <div class="phone-mockup dark-mode">
+        <div class="status-bar">
+            <span>9:41</span>
+            <span>📶 🔋</span>
+        </div>
+        <div class="profile-header">
+            <div class="profile-avatar"></div>
+        </div>
+        
+        <div class="profile-info">
+            <h3>Jennyfer Beckinsale</h3>
+            <p>29, Shanghai Graphic Designer</p>
+        </div>
+
+        <div class="stats-row">
+            <div class="stat-box"><div class="count">475</div><div class="label">Following</div></div>
+            <div class="stat-box"><div class="count">142</div><div class="label">Followers</div></div>
+        </div>
+
+        <div class="content" style="margin-top: 0; padding-top: 0;">
+            <div class="grid-gallery">
+                <div style="background-image: url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=150')"></div>
+                <div style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=150')"></div>
+                <div style="background-image: url('https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=150')"></div>
+            </div>
+
+            <div style="background: #1e1e1e; padding: 12px; border-radius: 12px; margin-top: 10px;">
+                <div style="display:flex; gap:10px; align-items:center; margin-bottom:8px;">
+                    <div style="width:30px; height:30px; border-radius:50%; background:#aaa;"></div>
+                    <div>
+                        <p style="font-size:12px; font-weight:600;">Jennyfer Beckinsale</p>
+                        <p style="font-size:9px; color:#666;">13 min ago</p>
+                    </div>
+                </div>
+                <p style="font-size:11px; color:#ccc; line-height:1.4;">Curabitur lobortis id lorem id bibendum. Ut id consectetur magna...</p>
+            </div>
+        </div>
+
+        <div class="nav-bar" style="background:#1e1e1e; border-top: 1px solid #222;">
+            <span class="nav-item">🏠</span>
+            <span class="nav-item">💬</span>
+            <span class="nav-item center-add-btn">+</span>
+            <span class="nav-item">⚡</span>
+            <span class="nav-item active">👤</span>
+        </div>
+    </div>
+
+
+    <div class="phone-mockup">
+        <div class="status-bar">
+            <span>9:41</span>
+            <span>📶 🔋</span>
+        </div>
+        <div class="content">
+            <div class="screen-header">
+                <span>➕</span>
+                <div class="screen-title">Channels</div>
+                <span>🔍</span>
+            </div>
+
+            <div class="channels-grid">
+                <div class="channel-card">
+                    <div class="badge-dot"></div>
+                    <div class="channel-logo" style="background: #2b7a78;">🏛️</div>
+                    <div class="channel-name">Century Avenu</div>
+                    <div class="channel-cat">Lifestyle</div>
+                    <div class="channel-followers">689 followers</div>
+                </div>
+                <div class="channel-card">
+                    <div class="badge-dot"></div>
+                    <div class="channel-logo" style="background: #1f2833;">🏙️</div>
+                    <div class="channel-name">Shanghai Live</div>
+                    <div class="channel-cat">Lifestyle</div>
+                    <div class="channel-followers">465K followers</div>
+                </div>
+                <div class="channel-card">
+                    <div class="badge-dot"></div>
+                    <div class="channel-logo" style="background: #0b6623;">☕</div>
+                    <div class="channel-name">Starbucks</div>
+                    <div class="channel-cat">Coffee</div>
+                    <div class="channel-followers">38K followers</div>
+                </div>
+                <div class="channel-card">
+                    <div class="badge-dot"></div>
+                    <div class="channel-logo" style="background: #111;">🎮</div>
+                    <div class="channel-name">Epic Games</div>
+                    <div class="channel-cat">Games</div>
+                    <div class="channel-followers">234K followers</div>
+                </div>
+            </div>
+        </div>
+        <div class="nav-bar">
+            <span class="nav-item">🏠</span>
+            <span class="nav-item">💬</span>
+            <span class="nav-item center-add-btn">+</span>
+            <span class="nav-item active">⚡</span>
+            <span class="nav-item">👤</span>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>="en">
+<head>
+<meta charset="UTF-8">
+<title>Restaurant App - Phone Mockups</title>
+<style>
+  :root{
+    --bg:#000;
+    --card:#fff;
+    --ink:#222;
+    --muted:#8a8a8a;
+    --accent:#2ecc71;
+    --star:#f5b342;
+    --frame:#111;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  ul{ list-style:none; }
+  body{
+    background:var(--bg);
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:80px 20px;
+    font-family:'Helvetica Neue', Arial, sans-serif;
+  }
+
+  .stage{
+    position:relative;
+    width:860px;
+    height:820px;
+  }
+
+  /* ---------- Phone frame ---------- */
+  .phone{
+    position:absolute;
+    width:300px;
+    height:610px;
+    background:#f7f7f7;
+    border-radius:38px;
+    box-shadow:0 30px 60px -15px rgba(0,0,0,0.7);
+    border:6px solid #fff;
+    overflow:hidden;
+  }
+  .phone::before{ /* notch */
+    content:"";
+    position:absolute;
+    top:0; left:50%;
+    transform:translateX(-50%);
+    width:120px; height:22px;
+    background:#fff;
+    border-radius:0 0 16px 16px;
+    z-index:5;
+  }
+  .status{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 18px 4px;
+    font-size:12px;
+    font-weight:600;
+    color:#fff;
+    position:relative;
+    z-index:4;
+  }
+  .status.dark-text{ color:#222; }
+
+  .screen{
+    height:100%;
+    overflow:hidden;
+    background:#fff;
+  }
+
+  /* ---------- Phone 1 (back-left, restaurant detail) ---------- */
+  .phone-1{
+    top:60px; left:0;
+    z-index:1;
+  }
+  .p1-photo{
+    height:150px;
+    background:url('https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=400&q=60') center/cover;
+    display:block;
+  }
+  .p1-card{
+    background:#fff;
+    margin-top:-18px;
+    border-radius:16px 16px 0 0;
+    padding:16px 16px 0;
+    position:relative;
+  }
+  .p1-card h3{ font-size:16px; color:var(--ink); }
+  .p1-card .sub{ display:block; font-size:11px; color:var(--muted); margin-bottom:6px;}
+  .stars{ display:block; color:var(--star); font-size:13px; letter-spacing:1px;}
+  .reviews{ display:block; font-size:11px; color:var(--muted); margin-bottom:10px;}
+  .info-row{ display:flex; justify-content:space-between; margin-bottom:8px; font-size:11px;}
+  .info-row .label{ color:var(--muted); }
+  .info-row .val{ color:var(--ink); text-align:right; max-width:60%; font-weight:600;}
+  .p1-badge{
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    padding:10px 14px;
+    text-align:center;
+    margin:12px auto;
+    width:90px;
+  }
+  .p1-badge .num{ font-size:20px; font-weight:700; color:var(--ink);}
+  .p1-badge .lbl{ font-size:9px; color:var(--muted);}
+
+  /* ---------- Phone 2 (middle, events) ---------- */
+  .phone-2{
+    top:0; left:190px;
+    z-index:2;
+  }
+  .p2-banner{
+    height:110px;
+    background:linear-gradient(rgba(0,60,50,0.25),rgba(0,60,50,0.45)),
+               url('https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=400&q=60') center/cover;
+    display:flex;
+    align-items:flex-end;
+    padding:10px;
+  }
+  .p2-banner h2{
+    color:#fff;
+    font-size:19px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+  }
+  .p2-tabs{
+    display:flex;
+    font-size:12px;
+    padding:10px 14px;
+    color:var(--muted);
+    border-bottom:1px solid #eee;
+    list-style:none;
+  }
+  .p2-tabs .active{ color:var(--ink); font-weight:700; margin-right:16px;}
+  .p2-tabs li + li{ margin-left:16px; }
+  .p2-event{
+    display:flex;
+    gap:10px;
+    padding:12px 14px;
+    border-bottom:1px solid #f2f2f2;
+  }
+  .p2-event img{
+    width:58px; height:74px; object-fit:cover; border-radius:6px;
+  }
+  .p2-event .meta{ flex:1; display:block; }
+  .p2-event .meta .name{ display:block; font-size:13px; font-weight:700; color:var(--ink);}
+  .p2-event .meta .date{ display:block; font-size:11px; color:var(--muted); margin:2px 0;}
+  .p2-event .price{ font-size:13px; font-weight:700; color:var(--ink); align-self:flex-end;}
+
+  /* ---------- Phone 3 (front-right, listing) ---------- */
+  .phone-3{
+    top:130px; left:400px;
+    z-index:3;
+    width:320px;
+    height:660px;
+  }
+  .p3-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:8px;
+    padding:14px;
+    list-style:none;
+  }
+  .p3-tile{
+    height:80px;
+    border-radius:10px;
+    background-size:cover;
+    background-position:center;
+    position:relative;
+    display:flex; align-items:flex-end;
+    padding:8px;
+    overflow:hidden;
+  }
+  .p3-tile::after{
+    content:"";
+    position:absolute; inset:0;
+    background:linear-gradient(to top, rgba(0,0,0,0.6), rgba(0,0,0,0.1));
+  }
+  .p3-tile .t-txt{ position:relative; z-index:2; color:#fff;}
+  .p3-tile .t-txt .h{ font-size:12px; font-weight:700;}
+  .p3-tile .t-txt .s{ font-size:9px; opacity:0.85;}
+
+  .p3-list{ padding:0 14px; list-style:none; }
+  .p3-item{
+    display:flex;
+    gap:10px;
+    padding:10px 0;
+    border-bottom:1px solid #f0f0f0;
+  }
+  .p3-item img{
+    width:64px; height:64px; border-radius:8px; object-fit:cover;
+  }
+  .p3-item .info{ flex:1; }
+  .p3-item .top-row{
+    display:flex; justify-content:space-between; align-items:flex-start;
+  }
+  .p3-item .name{ font-size:13px; font-weight:700; color:var(--ink);}
+  .p3-item .type{ font-size:10px; color:var(--muted); margin-bottom:4px;}
+  .p3-item .dist{ font-size:11px; font-weight:700; color:var(--accent); display:flex; align-items:center; gap:2px;}
+  .p3-item .row2{ display:flex; gap:12px; font-size:10px; color:var(--muted); align-items:center; margin-top:3px;}
+  .p3-item .row2 .stars{ font-size:11px; }
+</style>
+</head>
+<body>
+
+<main class="stage">
+
+  <!-- Phone 1 -->
+  <article class="phone phone-1">
+    <section class="screen">
+      <figure class="p1-photo"></figure>
+      <section class="p1-card">
+        <h3>Franch miracle</h3>
+        <span class="sub">Restaurant</span>
+        <span class="stars">★★★★☆</span>
+        <span class="reviews">(12 Reviews)</span>
+
+        <span class="info-row"><span class="label">Cuisine</span><span class="val">European</span></span>
+        <span class="info-row"><span class="label">Hours</span><span class="val">8:30 am - 11:00 pm</span></span>
+        <span class="info-row"><span class="label">Address</span><span class="val">No. 2108 Yanggao Middle</span></span>
+        <span class="info-row"><span class="label">Avg. cost per person</span><span class="val">10$-20$</span></span>
+        <span class="info-row"><span class="label">About</span><span class="val">Classical French Pastries, chefs, free wifi</span></span>
+
+        <section class="p1-badge">
+          <span class="num">34</span>
+          <span class="lbl">Reviews</span>
+        </section>
+      </section>
+    </section>
+  </article>
+
+  <!-- Phone 2 -->
+  <article class="phone phone-2">
+    <header class="status dark-text"><span>●●●●●</span><span></span></header>
+    <section class="screen">
+      <header class="p2-banner"><h2>Gabe Dixon & David Ryan Harris</h2></header>
+      <nav>
+        <ul class="p2-tabs">
+          <li class="active">Recommended</li><li>Night life</li>
+        </ul>
+      </nav>
+      <article class="p2-event">
+        <img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=100&q=60" alt="">
+        <section class="meta">
+          <h4 class="name">Bohemian nights</h4>
+          <span class="date">19.10.2018 · 21:00</span>
+        </section>
+        <span class="price">FREE</span>
+      </article>
+      <article class="p2-event">
+        <img src="https://images.unsplash.com/photo-1544216717-3bbf52512659?auto=format&fit=crop&w=100&q=60" alt="">
+        <section class="meta">
+          <h4 class="name">UFC Fight Night</h4>
+          <span class="date">19.10.2018 · 21:00</span>
+        </section>
+        <span class="price">550$</span>
+      </article>
+    </section>
+  </article>
+
+  <!-- Phone 3 -->
+  <article class="phone phone-3">
+    <header class="status dark-text"><span>●●●●●  📶</span><span>9:41</span></header>
+    <section class="screen">
+      <ul class="p3-grid">
+        <li class="p3-tile" style="background-image:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=300&q=60')">
+          <span class="t-txt"><span class="h">Hot Deals</span><span class="s">Best promotion</span></span>
+        </li>
+        <li class="p3-tile" style="background-image:url('https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=300&q=60')">
+          <span class="t-txt"><span class="h">Restaurant Types</span><span class="s">Pizza, Bar, Fast food</span></span>
+        </li>
+        <li class="p3-tile" style="background-image:url('https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=300&q=60')">
+          <span class="t-txt"><span class="h">International Cuisines</span><span class="s">Foods from all over the world</span></span>
+        </li>
+        <li class="p3-tile" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=300&q=60')">
+          <span class="t-txt"><span class="h">Top Ratings</span><span class="s">★ ★ ★ ★ ★</span></span>
+        </li>
+      </ul>
+
+      <ul class="p3-list">
+        <li class="p3-item">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=150&q=60" alt="">
+          <section class="info">
+            <span class="top-row">
+              <span><h4 class="name">Franch miracle</h4><span class="type">Restaurant</span></span>
+              <span class="dist">↗ 0.1 km</span>
+            </span>
+            <span class="row2"><span class="stars" style="color:var(--star)">★ 2.7</span><span>⏱ 7:30 am - 10:00 pm</span></span>
+            <span class="row2"><span>📍 No. 2108 Yanggao Middle Road</span></span>
+          </section>
+        </li>
+
+        <li class="p3-item">
+          <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=150&q=60" alt="">
+          <section class="info">
+            <span class="top-row">
+              <span><h4 class="name">Element fresh</h4><span class="type">Bar</span></span>
+              <span class="dist">↗ 1.2 km</span>
+            </span>
+            <span class="row2"><span class="stars" style="color:var(--star)">★ 4.7</span><span>⏱ 8:30 am - 11:00 pm</span></span>
+            <span class="row2"><span>📍 No. 28 West nanjing road</span></span>
+          </section>
+        </li>
+
+        <li class="p3-item">
+          <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=150&q=60" alt="">
+          <section class="info">
+            <span class="top-row">
+              <span><h4 class="name">Blue Frog</h4><span class="type">Bar</span></span>
+              <span class="dist">↗ 1.5 km</span>
+            </span>
+            <span class="row2"><span class="stars" style="color:var(--star)">★ 4.0</span><span>⏱ 8:30 am - 11:00 pm</span></span>
+            <span class="row2"><span>📍 No. 28 West nanjing road</span></span>
+          </section>
+        </li>
+
+        <li class="p3-item">
+          <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=150&q=60" alt="">
+          <section class="info">
+            <span class="top-row">
+              <span><h4 class="name">The Mint Leaf</h4><span class="type">Restaurant</span></span>
+              <span class="dist">↗ 2.1 km</span>
+            </span>
+            <span class="row2"><span class="stars" style="color:var(--star)">★ 3.0</span><span>⏱ 7:30 am - 10:00 pm</span></span>
+          </section>
+        </li>
+      </ul>
+    </section>
+  </article>
+
+</main>
+
+</body>
+</html>en">
+<head>
+<meta charset="UTF-8">
+<title>Catchub - Watch. Communicate. Create.</title>
+<style>
+  *{box-sizing:border-box; margin:0; padding:0;}
+  ul{ list-style:none; }
+  a{ text-decoration:none; color:inherit; }
+  body{
+    font-family:'Helvetica Neue', Arial, sans-serif;
+    color:#333;
+    overflow-x:hidden;
+    background:#fff;
+  }
+
+  /* ---------- store badges (reused) ---------- */
+  ul.badges{ display:flex; gap:12px; flex-wrap:wrap; }
+  a.badge{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:8px 18px;
+    border-radius:6px;
+    cursor:pointer;
+  }
+  a.badge.android{ background:linear-gradient(#8bc540,#6ba82e); }
+  a.badge.apple{ background:#111; }
+  a.badge b.icon{ width:22px; height:22px; display:block; }
+  a.badge b.icon svg{ width:100%; height:100%; fill:#fff; }
+  a.badge span.txt{ display:flex; flex-direction:column; line-height:1.1; }
+  a.badge span.txt span.small{ font-size:8px; color:#eee; }
+  a.badge span.txt span.big{ font-size:16px; font-weight:700; color:#fff; }
+
+  /* ---------- generic phone ---------- */
+  .phone{
+    position:absolute;
+    width:150px;
+    height:300px;
+    background:#fff;
+    border-radius:20px;
+    border:5px solid #fff;
+    box-shadow:0 20px 35px -12px rgba(0,0,0,0.35);
+    overflow:hidden;
+  }
+  .phone > figure{ width:100%; height:100%; background-size:cover; background-position:center; }
+
+  /* ---------- HERO ---------- */
+  header.hero{
+    position:relative;
+    padding:70px 8% 160px;
+    background:#f4f4f4;
+    overflow:hidden;
+  }
+  header.hero::after{
+    content:"";
+    position:absolute;
+    left:0; right:0; bottom:-1px;
+    height:120px;
+    background:#fff;
+    border-radius:50% 50% 0 0 / 100% 100% 0 0;
+    transform:scaleX(1.6);
+  }
+  h1.logo{
+    font-family:'Brush Script MT', cursive;
+    font-size:56px;
+    color:#e8541e;
+    margin-bottom:14px;
+  }
+  p.tagline{
+    font-size:15px;
+    font-weight:700;
+    letter-spacing:3px;
+    color:#222;
+    margin-bottom:6px;
+  }
+  p.subtag{
+    font-size:14px;
+    color:#888;
+    margin-bottom:26px;
+  }
+  figure.hero-phones{
+    position:absolute;
+    top:60px; right:5%;
+    width:320px; height:280px;
+  }
+  figure.hero-phones .phone-a{ top:0; left:0; z-index:1; }
+  figure.hero-phones .phone-b{ top:20px; left:70px; z-index:2; }
+  figure.hero-phones .phone-c{ top:0; left:150px; z-index:1; }
+
+  /* ---------- FEATURE SECTIONS ---------- */
+  section.feature{
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+    padding:110px 8%;
+    min-height:520px;
+  }
+  section.feature.alt{ background:#f4f4f4; }
+  section.feature figure.cluster{ position:relative; width:340px; height:340px; flex-shrink:0; }
+  section.feature article.copy{ max-width:420px; }
+  section.feature article.copy.center{ margin:0 auto; text-align:center; }
+  section.feature h2.eyebrow{
+    font-size:20px;
+    letter-spacing:4px;
+    font-weight:700;
+    color:#222;
+    margin-bottom:16px;
+  }
+  section.feature p.desc{
+    font-size:15px;
+    color:#999;
+    line-height:1.8;
+  }
+
+  /* channels cluster */
+  .cluster.channels .p1{ top:20px; left:0; transform:rotate(-8deg); z-index:1;
+    background:url('https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=300&q=60') center/cover; }
+  .cluster.channels .p2{ top:0; left:80px; transform:rotate(-2deg); z-index:2;
+    background:#fff; }
+  .cluster.channels .p3{ top:10px; left:160px; transform:rotate(6deg); z-index:3;
+    background:url('https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=300&q=60') center/cover; }
+
+  /* messages cluster */
+  .cluster.messages .p1{ top:10px; left:20px; transform:rotate(-6deg); z-index:1; background:#fff; }
+  .cluster.messages .p2{ top:40px; left:150px; transform:rotate(5deg); z-index:2; background:#fff; }
+
+  /* future cluster */
+  .cluster.future .p1{ top:30px; left:0; transform:rotate(-8deg); z-index:1;
+    background:url('https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=300&q=60') center/cover; }
+  .cluster.future .p2{ top:10px; left:80px; transform:rotate(-2deg); z-index:2; background:#111; }
+  .cluster.future .p3{ top:0; left:160px; transform:rotate(6deg); z-index:3; background:#fff; }
+
+  /* small category icon strip (from earlier deliverable) */
+  ul.mini-cats{
+    display:flex;
+    gap:18px;
+    justify-content:center;
+    padding:20px 0 0;
+  }
+  ul.mini-cats li{ display:flex; flex-direction:column; align-items:center; gap:6px; opacity:.35; }
+  ul.mini-cats b.circle{
+    width:34px; height:34px; border-radius:50%;
+    border:1px solid #999;
+    display:flex; align-items:center; justify-content:center;
+  }
+  ul.mini-cats span{ font-size:9px; color:#999; }
+
+  /* ---------- FOOTER CTA ---------- */
+  footer.cta{
+    text-align:center;
+    padding:80px 8% 60px;
+    background:#fff;
+  }
+  footer.cta p.lead{ font-size:15px; color:#333; margin-bottom:20px; }
+  footer.cta ul.badges{ justify-content:center; margin-bottom:30px; }
+  footer.cta p.ask{ font-size:13px; color:#555; margin-bottom:26px; }
+  footer.cta p.ask a.contact{ color:#2196f3; font-weight:700; }
+  footer.cta b.brand-mark{
+    display:block;
+    width:34px; height:34px;
+    margin:0 auto 6px;
+    color:#2c8de0;
+  }
+  footer.cta b.brand-mark svg{ width:100%; height:100%; fill:currentColor; }
+  footer.cta span.brand-name{ font-size:10px; letter-spacing:2px; color:#999; }
+
+  @media (max-width:900px){
+    section.feature{ flex-direction:column; text-align:center; }
+    section.feature article.copy{ max-width:100%; }
+    figure.hero-phones{ display:none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <h1 class="logo">Catchub</h1>
+  <p class="tagline">WATCH. COMMUNICATE. CREATE.</p>
+  <p class="subtag">Everything you need to socialise</p>
+
+  <ul class="badges">
+    <li>
+      <a class="badge android" href="#">
+        <b class="icon"><svg viewBox="0 0 24 24"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24c-1.44-.65-3.06-.65-4.5 0L10.09 5.67c-.19-.29-.56-.38-.85-.22-.3.16-.42.54-.26.85L10.82 9.5C7.29 11.44 5.3 15.32 5.3 20h13.4c0-4.68-1.99-8.56-5.5-10.5z"/></svg></b>
+        <span class="txt"><span class="small">Available on the Android</span><span class="big">App Store</span></span>
+      </a>
+    </li>
+    <li>
+      <a class="badge apple" href="#">
+        <b class="icon"><svg viewBox="0 0 170 170"><path d="M118 0c1.2 12-3.6 23.7-10 32-6.7 8.6-17.7 15.2-28.4 14.4-1.5-11.5 4-23.5 10.4-31 7-8.3 19-14.5 28-15.4z"/><path d="M150.8 62.4c-16.6 9.1-24.5 21.8-24.4 38.8.1 20.4 12.6 32.6 22.3 39.5-3.6 11-9 21.4-16.7 30.7-6.9 8.3-14.1 16.4-24.9 16.6-10.5.2-14-6.3-26-6.3-12 0-15.9 6.1-25.9 6.5-10.4.4-18.3-9-25.3-17.2C13.9 154.2 1.5 118.2 12 90.5c5.2-13.7 15.2-25.1 26.5-31.6 9-5.1 19.2-8 29-8.1 10.7-.1 20.9 6.9 27.4 6.9 6.5 0 18.6-8.5 31.4-7.3 5.3.2 20.3 2.1 30 15.4-.8.5-17.9 10.5-17.5 26.6z"/></svg></b>
+        <span class="txt"><span class="small">Download on the</span><span class="big">App Store</span></span>
+      </a>
+    </li>
+  </ul>
+
+  <figure class="hero-phones">
+    <b class="phone phone-a"><figure style="background:#111"></figure></b>
+    <b class="phone phone-b"><figure style="background:url('https://images.unsplash.com/photo-1633332755192-727a05c4013d?auto=format&fit=crop&w=300&q=60') center/cover"></figure></b>
+    <b class="phone phone-c"><figure style="background:#fff"></figure></b>
+  </figure>
+</header>
+
+<!-- ============ CHANNELS ============ -->
+<section class="feature">
+  <figure class="cluster channels">
+    <b class="phone p1"></b>
+    <b class="phone p2"></b>
+    <b class="phone p3"></b>
+  </figure>
+  <article class="copy">
+    <h2 class="eyebrow">CHANNELS</h2>
+    <p class="desc">Enjoy the videos and music you love. Create your own business or entertainment channel.</p>
+  </article>
+</section>
+
+<!-- ============ MESSAGES ============ -->
+<section class="feature alt">
+  <article class="copy">
+    <h2 class="eyebrow">MESSAGES</h2>
+    <p class="desc">Communicate seamlessly. Create your own professional or social group chat.</p>
+  </article>
+  <figure class="cluster messages">
+    <b class="phone p1"></b>
+    <b class="phone p2"></b>
+  </figure>
+</section>
+
+<!-- ============ IN FUTURE ============ -->
+<section class="feature">
+  <figure class="cluster future">
+    <b class="phone p1"></b>
+    <b class="phone p2"></b>
+    <b class="phone p3"></b>
+  </figure>
+  <article class="copy center">
+    <h2 class="eyebrow">IN FUTURE</h2>
+    <p class="desc">Communicate seamlessly. Create your own professional or social group chat.</p>
+    <ul class="mini-cats">
+      <li><b class="circle">🎟</b><span>Events</span></li>
+      <li><b class="circle">🎉</b><span>Party</span></li>
+      <li><b class="circle">🚇</b><span>Metro</span></li>
+      <li><b class="circle">💼</b><span>Jobs</span></li>
+      <li><b class="circle">🏠</b><span>Housing</span></li>
+      <li><b class="circle">📍</b><span>Places</span></li>
+    </ul>
+  </article>
+</section>
+
+<!-- ============ FOOTER CTA ============ -->
+<footer class="cta">
+  <p class="lead">For download click here:</p>
+  <ul class="badges">
+    <li>
+      <a class="badge android" href="#">
+        <b class="icon"><svg viewBox="0 0 24 24"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24c-1.44-.65-3.06-.65-4.5 0L10.09 5.67c-.19-.29-.56-.38-.85-.22-.3.16-.42.54-.26.85L10.82 9.5C7.29 11.44 5.3 15.32 5.3 20h13.4c0-4.68-1.99-8.56-5.5-10.5z"/></svg></b>
+        <span class="txt"><span class="small">Available on the Android</span><span class="big">App Store</span></span>
+      </a>
+    </li>
+    <li>
+      <a class="badge apple" href="#">
+        <b class="icon"><svg viewBox="0 0 170 170"><path d="M118 0c1.2 12-3.6 23.7-10 32-6.7 8.6-17.7 15.2-28.4 14.4-1.5-11.5 4-23.5 10.4-31 7-8.3 19-14.5 28-15.4z"/><path d="M150.8 62.4c-16.6 9.1-24.5 21.8-24.4 38.8.1 20.4 12.6 32.6 22.3 39.5-3.6 11-9 21.4-16.7 30.7-6.9 8.3-14.1 16.4-24.9 16.6-10.5.2-14-6.3-26-6.3-12 0-15.9 6.1-25.9 6.5-10.4.4-18.3-9-25.3-17.2C13.9 154.2 1.5 118.2 12 90.5c5.2-13.7 15.2-25.1 26.5-31.6 9-5.1 19.2-8 29-8.1 10.7-.1 20.9 6.9 27.4 6.9 6.5 0 18.6-8.5 31.4-7.3 5.3.2 20.3 2.1 30 15.4-.8.5-17.9 10.5-17.5 26.6z"/></svg></b>
+        <span class="txt"><span class="small">Download on the</span><span class="big">App Store</span></span>
+      </a>
+    </li>
+  </ul>
+  <p class="ask">Any questions? Feel free to <a class="contact" href="#">CONTACT US</a></p>
+  <b class="brand-mark"><svg viewBox="0 0 24 24"><path d="M12 2l9 4.5v9L12 22l-9-6.5v-9z"/></svg></b>
+  <span class="brand-name">PERATUDE</span>
+</footer>
+
+</body>
+</html>g="en">
+<head>
+<meta charset="UTF-8">
+<title>Apple Store Badge</title>
+<style>
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    font-family:Arial, Helvetica, sans-serif;
+  }
+
+  a.badge{
+    position:relative;
+    display:inline-flex;
+    align-items:center;
+    gap:18px;
+    padding:14px 30px;
+    background:linear-gradient(#3a3a3a, #1c1c1c);
+    border-radius:8px;
+    box-shadow:0 10px 18px -6px rgba(0,0,0,0.5);
+    cursor:pointer;
+    text-decoration:none;
+  }
+
+  a.badge b.apple-icon{
+    display:block;
+    width:38px;
+    height:38px;
+  }
+
+  a.badge b.apple-icon svg{
+    width:100%;
+    height:100%;
+    fill:#fff;
+  }
+
+  a.badge span.text{
+    display:flex;
+    flex-direction:column;
+    line-height:1.15;
+  }
+
+  a.badge span.text span.top{
+    font-size:15px;
+    color:#ddd;
+  }
+
+  a.badge span.text span.bottom{
+    font-size:29px;
+    font-weight:600;
+    color:#fff;
+  }
+</style>
+</head>
+<body>
+
+  <a class="badge" href="#">
+    <b class="apple-icon">
+      <svg viewBox="0 0 170 170" xmlns="http://www.w3.org/2000/svg">
+        <path d="M118 0c1.2 12-3.6 23.7-10 32-6.7 8.6-17.7 15.2-28.4 14.4-1.5-11.5 4-23.5 10.4-31 7-8.3 19-14.5 28-15.4z"/>
+        <path d="M150.8 62.4c-16.6 9.1-24.5 21.8-24.4 38.8.1 20.4 12.6 32.6 22.3 39.5-3.6 11-9 21.4-16.7 30.7-6.9 8.3-14.1 16.4-24.9 16.6-10.5.2-14-6.3-26-6.3-12 0-15.9 6.1-25.9 6.5-10.4.4-18.3-9-25.3-17.2C13.9 154.2 1.5 118.2 12 90.5c5.2-13.7 15.2-25.1 26.5-31.6 9-5.1 19.2-8 29-8.1 10.7-.1 20.9 6.9 27.4 6.9 6.5 0 18.6-8.5 31.4-7.3 5.3.2 20.3 2.1 30 15.4-.8.5-17.9 10.5-17.5 26.6z"/>
+      </svg>
+    </b>
+    <span class="text">
+      <span class="top">Available on the</span>
+      <span class="bottom">Apple Store</span>
+    </span>
+  </a>
+
+</body>
+</html>
+<meta charset="UTF-8">
+<title>Android Badge</title>
+<style>
+  body {
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  .badge {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 14px 30px;
+    background: linear-gradient(#f2f2f2, #e2e2e2);
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    box-shadow: 0 8px 15px -5px rgba(0,0,0,0.4);
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  .badge .android-icon {
+    width: 42px;
+    height: 42px;
+    fill: #3a3a3a;
+  }
+
+  .badge .text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+  }
+
+  .badge .text .top {
+    font-size: 15px;
+    color: #333;
+  }
+
+  .badge .text .bottom {
+    font-size: 30px;
+    font-weight: bold;
+    color: #2b2b2b;
+  }
+</style>
+</head>
+<body>
+
+  <a href="#" class="badge">
+    <svg class="android-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24c-1.44-.65-3.06-.65-4.5 0L10.09 5.67c-.19-.29-.56-.38-.85-.22-.3.16-.42.54-.26.85L10.82 9.5C7.29 11.44 5.3 15.32 5.3 20h13.4c0-4.68-1.99-8.56-5.5-10.5-.19-.02-.4-.02-.6-.02zM9.5 17.25c-.65 0-1.18-.53-1.18-1.18s.53-1.18 1.18-1.18 1.18.53 1.18 1.18-.53 1.18-1.18 1.18zm5 0c-.65 0-1.18-.53-1.18-1.18s.53-1.18 1.18-1.18 1.18.53 1.18 1.18-.53 1.18-1.18 1.18z"/>
+    </svg>
+    <div class="text">
+      <span class="top">Available on the</span>
+      <span class="bottom">Android</span>
+    </div>
+  </a>
+
+</body>
+</html>
